@@ -1,6 +1,11 @@
 # Obsidian field notes
 
-Start with the [December learning log](published/Daily%20Notes/December.md) or pick a symptom below. These are observations from individual support cases. Behavior can vary by provider, model and configuration.
+Browse the daily learning logs or pick a symptom below.
+
+- [December](published/Daily%20Notes/December.md) · 26 notes on phone provisioning, fax, networking and service requests
+- [November](published/Daily%20Notes/November.md) · 4 notes on billing, routers, recordings and latency
+
+These are observations from individual support cases. Behavior can vary by provider, model and configuration.
 
 ## Troubleshooting
 
